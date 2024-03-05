@@ -15,7 +15,7 @@ The three molecules were tested on antiviral assay, cytotoxic assay, ADP-glo ass
   <img src="https://github.com/StructuralGenomicsConsortium/CNP10-CHIKV-Naphthoquinone/blob/main/Wiki%20Files/Results.jpeg" />
 </p>
 
-The molecules don't show any interesting activity against CHIKV nsp2 helicase, with the lowest IC50 being only 61 uM (RA-0003419, ADP-glo assay). All three molecules didn't show inhibition at highest concentration tested (200 uM) on the unwinding assay. In terms of the antiviral activity, one molecule (RA-0003418) showed inhibition below 10 uM (against CHIKV and VEEV), however it also showed cytotoxicity with an IC50 of 16 uM.
+The molecules don't show any interesting activity against CHIKV nsp2 helicase, with the lowest IC50 being only 61 uM (RA-0003419, ADP-glo assay). All three molecules didn't show inhibition at highest concentration tested (200 uM) on the unwinding assay. In terms of the antiviral activity, one molecule (RA-0003418) showed inhibition below 10 uM (against CHIKV and VEEV), however it also showed cytotoxicity with an IC50 of 16 uM. (Cytotoxicity in this series [was always a concern](https://github.com/StructuralGenomicsConsortium/CNP10-CHIKV-Naphthoquinone/issues/1)).
 
 
 ## Any future?
