@@ -22,4 +22,8 @@ The molecules don't show any interesting activity against CHIKV nsp2 helicase, w
 
 The results indicate that efforts into developing this motif further should be stopped for now, has we have no indication of selectivity towards a target protein and the molecules show cytoxicity in the similar potency to antiviral activity.
 
+[Quinones are also known PAINS!](https://github.com/StructuralGenomicsConsortium/CNP10-CHIKV-Naphthoquinone/issues/2#issue-2171627016)
+
+<b>We are pausing this series, is there anything we missed?<b>
+
 <u>If there is a way to decrease the cytotoxicity while maintaining antiviral activity, we would be able to explore this series further.<u>
